@@ -3,44 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive pricing component">
+  <meta name="author" content="Eric Aguayo">
+  <meta name="keywords" content="pricing, component, interactive">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <title>Frontend Mentor | Interactive pricing component</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-  <style>
-    .attribution {
-      font-size: 11px;
-      text-align: center;
-    }
-
-    .attribution a {
-      color: hsl(228, 45%, 44%);
-    }
-  </style>
-  <script src="js/script.js"></script>
+  
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main>
     <header class="header-bg">
+      <img class="header-bg__image" src="images/pattern-circles.svg" alt="pattern circles">
       <h1>Simple, traffic-based pricing</h1>
       <p>Sign-up for our 30-day trial. No credit card required.</p>
     </header>
-    <div class="pricing-card">
-      <div class="card-top">
-        <!-- Pageviews change as the slider is moved -->
-        <span class="pageviews">Pageviews</span>
-        <span class="price">$<span id="price-value">16</span> / month</span>
+    <div class="pricing-card yearly-active">
+      <div class="card-top" id="card-top">
+        <p class="pageviews" id="pageviews">100k PAGEVIEWS</p>
+        <span class="price-value" id="price-value">
+          &dollar;16.00
+          <span class="month-value">/ month</span>
+        </span>
       </div>
-      <input type="range" min="1" max="100" value="50" class="slider" id="pageview-slider">
-      <div class="billing-toggle">
+      <input type="range" min="1" max="100" value="50" class="slider" id="value-slider">
+      <div class="billing-toggle" id="billing-choice">
         <span>Monthly Billing</span>
-        <label class="switch">
-          <input type="checkbox" id="billing-toggle">
-          <span class="slider-toggle"></span>
-        </label>
-        <span>Yearly Billing <span class="discount">25% discount</span></span>
+        <span>
+          <input type="checkbox" id="toggle" class="toggle-input" />
+          <label for="toggle" class="switch">
+            <div class="slider-toggle">
+              <div class="toggle-circle"></div>
+            </div>
+          </label>
+        </span>
+        <label>Yearly Billing </label>
+        <span class="discount">25% discount</span>
       </div>
       <div class="card-bottom">
         <div>
