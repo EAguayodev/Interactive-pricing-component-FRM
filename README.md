@@ -29,7 +29,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Github](https://github.com/EAguayodev/Interactive-pricing-component-FRM)
-- Live Site URL: [Netlify](https://your-live-site-url.com)
+- Live Site URL: [Netlify](https://nteractive-rating-component.netlify.app/)
 
 ## My process
 
@@ -40,7 +40,7 @@ Users should be able to:
 - Desktop-first workflow
 
 ### What I learned
-
+My main learning happened while implementing the pricing toggle feature. I needed the displayed pricing to update based on whether the user selected yearly or monthly billing. The most challenging part was connecting the toggle behavior with the input range slider so that as the user scrolled left or right, the pricing dynamically updated. This helped me better understand how to combine event listeners with DOM manipulation to make UI components feel more interactive and intuitive.
 
 To see how you can add code snippets, see below:
 
@@ -78,7 +78,9 @@ const tiers = [
 ```
 
 ### Continued development
-For continued development I willbe continuing my learnings by continuing to complete the junior and intermediate challenges both free and premium.
+For continued development, I plan to push my skills further by consistently working through both junior and intermediate Frontend Mentor challenges, across both free and premium tiers. My focus will be on sharpening my ability to structure projects with clean, reusable code, while also experimenting with different approaches to problem-solving.
+
+I also want to use these challenges as a way to practice balancing functionality with design fidelity—making sure my solutions not only meet the technical requirements but also stay true to the original design specifications. As I progress, I’ll keep challenging myself to use more advanced JavaScript features, CSS methodologies, and possibly start layering in frameworks when the project calls for it.
 
 
 ### Useful resources
@@ -89,3 +91,5 @@ For continued development I willbe continuing my learnings by continuing to comp
 - Frontend Mentor - [@yourusername](https://www.frontendmentor.com)
 
 ## Acknowledgments
+A big thank you to Frontend Mentor
+ for providing such well-structured challenges that continually push me to learn and improve. These projects give me the opportunity to practice real-world scenarios in HTML, CSS, and JavaScript while refining both my problem-solving and design-to-code skills.
